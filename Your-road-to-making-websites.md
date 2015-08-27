@@ -15,7 +15,7 @@ Here's a list of resources for you add to/reinforce your work. These are the bas
 
 - Make webpages **interactive**: https://www.khanacademy.org/computing/computer-programming/html-css-js
 
-### git & GitHub
+### Git & GitHub
 
 - This repo you are looking at right now
 
