@@ -14,9 +14,9 @@ We are aiming to make things from scratch. If you wonder why, [read this]().
 
 # So you want to be fast
 
-Recommend reading: **In the Beginning There Was Command Line** by Neal Stephenson
+Read this for historical context: **In the Beginning There Was Command Line** by Neal Stephenson
 
-[Free txt file](http://www.cryptonomicon.com/command.zip) or [get it for $10](http://www.amazon.com/In-Beginning-was-Command-Line/dp/0380815931). Your choice.
+[Get a free txt file](http://www.cryptonomicon.com/command.zip) or [pay $10 for it](http://www.amazon.com/In-Beginning-was-Command-Line/dp/0380815931). Your choice.
 
 ### Command Line Interface (CLI)
 
@@ -36,8 +36,10 @@ And then there's the good ol' practice. Pick one of the following -- they are si
 ### Git & GitHub
 
 - https://www.codecademy.com/learn/learn-git
-- Where you are right now. Can you believe you're in the thick of it all along? This repository was created for git/GitHub portion of the HTML/CSS module at CUNY-J.
+- Can you believe you're in the thick of it all along? This repository was created for git/GitHub portion of the HTML/CSS module at CUNY-J. Follow step 0 to step 5 as you wish: https://github.com/jueyang/know-your-tools
 
-# Now that you've created a website, put it up
+# So you made a website -- release it into the wild
+
+You will learn about hosting a free site on GitHub, using `gh-pages`, and domain name stuff.
 
 - http://makethisinanhour.com/
