@@ -1,6 +1,6 @@
 Here's a list of resources for you add to/reinforce your work. These are the basic skills you should have as a journalist in this digital age!
 
-### Internet 101
+## Internet 101
 
 - What is internet? It's more than you think! https://www.khnacademy.org/computing/computer-science/internet-intro
 - What People Mean When They Talk About ‘The Cloud’? Hint: it's a bunch of hard places. http://www.theatlantic.com/technology/archive/2015/11/what-people-mean-when-they-talk-about-the-cloud/413758/
