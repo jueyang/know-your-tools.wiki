@@ -12,9 +12,9 @@ We are aiming to make things from scratch. If you wonder why, [read this]().
 - Make a website: https://www.codecademy.com/en/skills/make-a-website
 - Make webpages **interactive**: https://www.khanacademy.org/computing/computer-programming/html-css-js
 
-# Getting used to an efficient interface
+# So you want to be fast
 
-Recommend reading: In the Beginning There Was Command Line by Neal Stephenson [free txt file](http://www.cryptonomicon.com/command.zip) or [get it for $10](http://www.amazon.com/In-Beginning-was-Command-Line/dp/0380815931)
+Recommend reading: In the Beginning There Was Command Line by Neal Stephenson: [free txt file](http://www.cryptonomicon.com/command.zip) or [get it for $10](http://www.amazon.com/In-Beginning-was-Command-Line/dp/0380815931)
 
 ### Command Line Interface (CLI)
 
