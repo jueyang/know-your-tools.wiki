@@ -14,7 +14,9 @@ We are aiming to make things from scratch. If you wonder why, [read this]().
 
 # So you want to be fast
 
-Recommend reading: In the Beginning There Was Command Line by Neal Stephenson: [free txt file](http://www.cryptonomicon.com/command.zip) or [get it for $10](http://www.amazon.com/In-Beginning-was-Command-Line/dp/0380815931)
+Recommend reading: **In the Beginning There Was Command Line** by Neal Stephenson
+
+[Free txt file](http://www.cryptonomicon.com/command.zip) or [get it for $10](http://www.amazon.com/In-Beginning-was-Command-Line/dp/0380815931). Your choice.
 
 ### Command Line Interface (CLI)
 
