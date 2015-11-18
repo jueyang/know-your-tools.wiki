@@ -28,10 +28,9 @@ But at some point, you gotta dive in. There is another game, you will install it
 
 - Find the murderer: https://github.com/veltman/clmystery
 
-And then there's the good ol' practice. Pick one of the following -- they are similar.
+And then there's the good ol' practice.
 
 - https://www.codecademy.com/learn/learn-the-command-line
-- https://www.codecademy.com/en/courses/learn-the-command-line 
 
 ### Git & GitHub
 
