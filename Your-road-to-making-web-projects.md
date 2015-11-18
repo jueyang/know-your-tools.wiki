@@ -10,7 +10,7 @@ If you want to build or manage a web project, these are useful things to know an
 We are aiming to make things from scratch. If you wonder why, [read this](https://gist.github.com/jueyang/c4fb0017828c4ba8810f).
 
 - Make a website: https://www.codecademy.com/en/skills/make-a-website
-- Make webpages **interactive**: https://www.khanacademy.org/computing/computer-programming/html-css-js
+- Make webpages interactive: https://www.khanacademy.org/computing/computer-programming/html-css-js
 
 # So you want to be fast
 
